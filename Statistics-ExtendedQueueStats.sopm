@@ -63,7 +63,7 @@
         ((enjoy))&lt;br/&gt;
         &lt;br/&gt;
     </IntroInstall>
-    <IntroInstall Lang="de" Title="Installation Information" Type="pre">
+    <IntroInstall Lang="de" Title="Installationsinformation" Type="pre">
         &lt;br/&gt;
         &lt;strong&gt;WILLKOMMEN&lt;/strong&gt;
         &lt;br/&gt;
@@ -96,7 +96,7 @@
         ((enjoy))&lt;br/&gt;
         &lt;br/&gt;
     </IntroUpgrade>
-    <IntroUpgrade Lang="de" Title="Upgrade Information" Type="pre">
+    <IntroUpgrade Lang="de" Title="Aktualisierungsinformation" Type="pre">
         &lt;br/&gt;
         &lt;strong&gt;WILLKOMMEN&lt;/strong&gt;
         &lt;br/&gt;
