@@ -7,7 +7,7 @@
     <URL>https://otobo.io/</URL>
     <License>GNU GENERAL PUBLIC LICENSE Version 3, 29 June 2007</License>
     <Description Lang="en">Contains additional statistic modules for ticket analysis.</Description>
-    <Description Lang="de">Das Statistics-ExtendedQueueStats Paket.</Description>
+    <Description Lang="de">Enthält zusätzliche Statistik Module zur Ticket Evaluation.</Description>
     <Description Lang="hu">További statisztikai modulokat tartalmaz a jegyelemzéshez.</Description>
     <Filelist>
         <File Permission="660" Location="Kernel/Config/Files/XML/Statistics-ExtendedQueueStats.xml" />
